@@ -1,0 +1,539 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"PATI",
+				"patient_blood_volume"
+			],
+			[
+				"patien",
+				"patient_blood_volume"
+			],
+			[
+				"num",
+				"num_tablets_per_dose"
+			],
+			[
+				"Vp",
+				"VP2"
+			],
+			[
+				"tvv",
+				"TVVP2"
+			],
+			[
+				"TVV",
+				"TVVP2"
+			],
+			[
+				"ETA",
+				"ETA4_rv"
+			],
+			[
+				"ET",
+				"ETA3_rv"
+			],
+			[
+				"TVC",
+				"TVCLM"
+			],
+			[
+				"eta",
+				"ETA7_rv"
+			],
+			[
+				"TH",
+				"THETA7"
+			],
+			[
+				"i_",
+				"i_adq_k54"
+			],
+			[
+				"pre",
+				"PREGNANCY"
+			],
+			[
+				"the",
+				"THETA2"
+			],
+			[
+				"THETA3",
+				"THETA3_rv"
+			],
+			[
+				"THER",
+				"THETA9_rv"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "/mnt/d/Dropbox/Other/Common_Win_Linux_Admin/howtouselinux.idiots",
+			"file_size": 8022,
+			"file_write_time": 133493868320000000,
+			"settings":
+			{
+				"buffer_size": 8022,
+				"line_ending": "Unix"
+			},
+			"undo_stack":
+			[
+			]
+		},
+		{
+			"file": "cpp/makefile",
+			"file_size": 834,
+			"file_write_time": 134414804998153787,
+			"settings":
+			{
+				"buffer_size": 834,
+				"encoding": "UTF-8",
+				"line_ending": "Unix"
+			},
+			"undo_stack":
+			[
+				[
+					6,
+					1,
+					"insert",
+					{
+						"characters": "\n"
+					},
+					"AgAAACQCAAAAAAAAJQIAAAAAAAAAAAAAJQIAAAAAAAAnAgAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAJAIAAAAAAAAkAgAAAAAAAP///////+9/"
+				],
+				[
+					7,
+					1,
+					"paste",
+					null,
+					"AQAAACcCAAAAAAAAYQIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAJwIAAAAAAAAnAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					10,
+					1,
+					"insert",
+					{
+						"characters": "rtemether"
+					},
+					"CQAAAEgCAAAAAAAASQIAAAAAAAACAAAAZHFJAgAAAAAAAEoCAAAAAAAAAAAAAEoCAAAAAAAASwIAAAAAAAAAAAAASwIAAAAAAABMAgAAAAAAAAAAAABMAgAAAAAAAE0CAAAAAAAAAAAAAE0CAAAAAAAATgIAAAAAAAAAAAAATgIAAAAAAABPAgAAAAAAAAAAAABPAgAAAAAAAFACAAAAAAAAAAAAAFACAAAAAAAAUQIAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAASgIAAAAAAABIAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					14,
+					1,
+					"insert",
+					{
+						"characters": "rtemeth"
+					},
+					"BwAAAD0CAAAAAAAAPgIAAAAAAAACAAAAZHE+AgAAAAAAAD8CAAAAAAAAAAAAAD8CAAAAAAAAQAIAAAAAAAAAAAAAQAIAAAAAAABBAgAAAAAAAAAAAABBAgAAAAAAAEICAAAAAAAAAAAAAEICAAAAAAAAQwIAAAAAAAAAAAAAQwIAAAAAAABEAgAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAAPwIAAAAAAAA9AgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					15,
+					1,
+					"insert",
+					{
+						"characters": "er"
+					},
+					"AgAAAEQCAAAAAAAARQIAAAAAAAAAAAAARQIAAAAAAABGAgAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAARAIAAAAAAABEAgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					24,
+					1,
+					"paste",
+					null,
+					"AQAAAPQCAAAAAAAABQMAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAA9AIAAAAAAAD0AgAAAAAAAAAAAAAAAPC/"
+				],
+				[
+					25,
+					1,
+					"insert",
+					{
+						"characters": " "
+					},
+					"AQAAAAUDAAAAAAAABgMAAAAAAAAAAAAA",
+					"AQAAAAAAAAABAAAABQMAAAAAAAAFAwAAAAAAAAAAAAAAAPC/"
+				]
+			]
+		},
+		{
+			"file": "cpp/main.cpp",
+			"file_size": 33615,
+			"file_write_time": 133916467690000000,
+			"settings":
+			{
+				"buffer_size": 33615,
+				"line_ending": "Unix"
+			}
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"set synt c++",
+				"Set Syntax: C++"
+			],
+			[
+				"syntax use",
+				"Set Syntax: Regular Expression"
+			],
+			[
+				"proj",
+				"Project: Edit Project"
+			]
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"file_history":
+	[
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/art-lum.CODE1.nonmem",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/run1_AQ.20240326.mod",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/run1_AQ.20240326_corrected.mod",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/README.md",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/pkpd_ppq.h",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/pkpd_ppq.cpp",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/pkpd_lum.h",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/CMakeLists.txt",
+		"/mnt/d/Dropbox/Bio/Genomes/2017 Mareks Disease Virus - Recombination/_2025_ANALYSIS/9_Testing_Recombo_within_BFR_A2/9.2_Recombo_Within_BFRs/summary.withinBFR.p-values.txt",
+		"/mnt/d/Dropbox/Bio/Genomes/2017 Mareks Disease Virus - Recombination/_2025_ANALYSIS/9_Testing_Recombo_within_BFR_A2/run009.3s.BFRs.csv",
+		"/mnt/d/Dropbox/Bio/Genomes/2017 Mareks Disease Virus - Recombination/_2025_ANALYSIS/8_Aligment7_w_manually_broken_BFRs_at_repeat_regions/8.2_Recombo_Within_BFRs/BFR_A1.3s.log",
+		"/mnt/d/Dropbox/Bio/Genomes/2017 Mareks Disease Virus - Recombination/_2025_ANALYSIS/8_Aligment7_w_manually_broken_BFRs_at_repeat_regions/8.2_Recombo_Within_BFRs/BFR_A2.3s.log",
+		"/mnt/d/Dropbox/Bio/Genomes/2017 Mareks Disease Virus - Recombination/_2025_ANALYSIS/7_Trimmed_Genomes_with_Masked_Repeats/7.2_Recombo_Within_BFRs/summary.withinBFR.p-values.txt",
+		"/mnt/d/Dropbox/Bio/Genomes/2017 Mareks Disease Virus - Recombination/_2025_ANALYSIS/py/bfr_pipeline.py",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/pkpd_lum.cpp",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/pkpd_dha.h",
+		"/mnt/d/Github/maciekboni/2026-pkpd-cleanrepo-moru-models/cpp/CMakeLists.txt",
+		"/mnt/d/Dropbox/Other/Common_Win_Linux_Admin/github-recovery-codes.txt",
+		"/mnt/d/Dropbox/Bio/Genomes/2017 Mareks Disease Virus - Recombination/_2025_ANALYSIS/10_Additional_Masking_Polishing_Jun4_2025/10.3_Final_NRRs/NRR1.afa",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/pkpd_artemether.cpp",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/pkpd_artemether.h",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/pkpd_dha.cpp",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/model.details.fromJoelAndRichard.v2.txt",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/makefile",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/model.details.fromJoelAndRichard.txt",
+		"/mnt/d/Dropbox/Bio/Genomes/2017 Mareks Disease Virus - Recombination/_2025_ANALYSIS/8_Aligment7_w_manually_broken_BFRs_at_repeat_regions/run007_manually_broken.3s.BFRs.csv",
+		"/mnt/d/Dropbox/Bio/Various/_Grants/WIP  -  IDEEL Effectiveness and Recurrence grant/notes.txt",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/pkpd_ppq.r",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/out.lum.allpatients.v20240326.csv",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/simple_out",
+		"/mnt/d/Dropbox/Bio/Genomes/2017 Mareks Disease Virus - Recombination/_2025_ANALYSIS/10_Additional_Masking_Polishing_Jun4_2025/10.3_Final_NRRs/tmp1.afa",
+		"/mnt/d/Dropbox/Bio/Genomes/2017 Mareks Disease Virus - Recombination/_2025_ANALYSIS/10_Additional_Masking_Polishing_Jun4_2025/Master_Masked_Trimmed_Alignment.fasta",
+		"/mnt/d/Dropbox/Bio/Genomes/2017 Mareks Disease Virus - Recombination/_2025_ANALYSIS/8_Aligment7_w_manually_broken_BFRs_at_repeat_regions/8.4_Constructing_NRRs_May_2_2025/notes.txt",
+		"/mnt/d/Dropbox/Bio/Genomes/2017 Mareks Disease Virus - Recombination/_2025_ANALYSIS/8_Aligment7_w_manually_broken_BFRs_at_repeat_regions/8.3_Constructing_NRRs/notes.txt",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/out.dha.allpatients.v20240318.csv",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/main.cpp",
+		"/mnt/d/Dropbox/Bio/Projects/2024 Tanzania Artemisinin Resistance Response/_MODEL_CALIBRATION_v1_10perc_privatemarket/01_KAG_BETA_PIXEL_BY_PIXEL/MFB-Beta-Calibration - testing only/kag-calibration.yml",
+		"/mnt/d/Dropbox/Bio/Projects/2024 Tanzania Artemisinin Resistance Response/_MODEL_CALIBRATION_v1_10perc_privatemarket/01_KAG_BETA_PIXEL_BY_PIXEL/basic_intructions.txt",
+		"/mnt/d/Dropbox/Bio/Projects/2024 Kenya Artemisinin Resistance Response/_MODEL_CALIBRATION_v1_duplicate_test_of_OwlsNest_run/ken-calibration.yml",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/pkpd_adq.cpp",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/pkpd_adq.h",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/out.ppq.allpatients.v20240318.csv",
+		"/mnt/d/Github/maciekboni/2019-test-ppq-pk/art-lum.CODE2.nonmem",
+		"/mnt/d/Dropbox/Other/Common_Win_Linux_Admin/details.3seq.table_builds.txt",
+		"/mnt/d/Dropbox/Other/Common_Win_Linux_Admin/Daniels Spelling.txt",
+		"/mnt/d/Dropbox/Bio/Students/_Postdocs/Robert Zupko/Rwanda Spatial Model/Manuscript - District Ranking/2024-Tosca-Runs/all_tf_percentages.csv",
+		"/mnt/d/Dropbox/Bio/Students/_Postdocs/Robert Zupko/Rwanda Spatial Model/Manuscript - District Ranking/2024-Tosca-Runs/023-STRAT-FIXED-PREVRANK-TOP0.25-DP/run_consec_MaSims",
+		"/mnt/d/Dropbox/Other/Common_Win_Linux_Admin/CHEATSHEET.keyboard_shortcuts_for_fman.txt",
+		"/home/maciek/.config/sublime-text/Packages/User/Default (Linux).sublime-keymap",
+		"/home/maciek/.config/fman/Plugins/User/Settings/Theme (Linux).css",
+		"/home/maciek/.favoritedirs",
+		"/home/maciek/.config/fman/Plugins/User/Settings/Key Bindings.json",
+		"/home/maciek/.config/sublime-text/Packages/User/Default.sublime-theme",
+		"/home/maciek/.config/fman/Plugins/User/Settings/Theme.css",
+		"/home/maciek/.config/fman/Plugins/User/Settings/Panes (Linux).json",
+		"/mnt/d/Dropbox/Bio/Students/_Postdocs/Robert Zupko/Rwanda Spatial Model/Manuscript - District Ranking/2024-Tosca-Runs/run_consec_MaSims",
+		"/home/maciek/.config/sublime-text/common_settings_files.sublime-project",
+		"/mnt/d/Dropbox/Bio/Students/_Postdocs/Robert Zupko/Rwanda Spatial Model/Manuscript - District Ranking/2024-Tosca-Runs/rwa-fixed-frequency-0.5-al.yml",
+		"/mnt/d/Dropbox/Bio/Genomes/2022-all-sarbecovirus-recombo-analysis/py/bfr_pipeline.py",
+		"/mnt/d/Dropbox/Bio/Students/_Postdocs/Robert Zupko/Rwanda Spatial Model/Manuscript - District Ranking/2024-Tosca-Runs/runtimes.txt",
+		"/mnt/d/Dropbox/Bio/Source/malariaibm-2024/getting-started-guide-malariaibm-for-MFB.txt",
+		"/home/maciek/.config/fman/Plugins/User/Settings/Visited Paths (Linux).json",
+		"/home/maciek/.config/fman/Plugins/User/Settings/Sort Settings (Linux).json",
+		"/home/maciek/.config/fman/Plugins/User/Settings/Key Bindings (Linux).json",
+		"/home/maciek/.config/fman/Plugins/User/Settings/Core Settings.json",
+		"/home/maciek/.config/fman/Plugins/User/Settings/Core Settings (Linux).json",
+		"/home/maciek/.config/sublime-text/Packages/User/Celeste.sublime-color-scheme",
+		"/home/maciek/.config/sublime-text/Packages/User/Preferences.sublime-settings",
+		"/mnt/d/Dropbox/Bio/Students/_Postdocs/Robert Zupko/Rwanda Spatial Model/Manuscript - District Ranking/2024-Tosca-Runs/rwa_treatment.asc"
+	],
+	"find":
+	{
+		"height": 44.0
+	},
+	"find_in_files":
+	{
+		"height": 0.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"weight",
+			"raxml",
+			"central_volume_of_distribution",
+			"patient_blood_volume",
+			"weight",
+			"stepsize_PMF",
+			"G_CLO_PMF",
+			"G_DENSITY_50",
+			"stepsize_PMF",
+			"G_CLO_PMF",
+			"stepsize_PMF",
+			"weight",
+			"genera",
+			"G_CLO_WE",
+			"    double F1            = TVF1 * exp( ETA6_rv );\n    double F1_later_dose = THETA6 * exp( ETA6_rv );\n",
+			"num_doses_given",
+			"lum",
+			"double Q1 = THETA3_pe * pow( weight/median_weight, ACL ); \n    double V2 = THETA2_pe * pow( weight/median_weight, AV ); \n",
+			"v_parasitedensity_in_blood",
+			"give_next_dose_to_patient",
+			"ppq",
+			"show"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+			"adq",
+			"lum"
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "/mnt/d/Dropbox/Other/Common_Win_Linux_Admin/howtouselinux.idiots",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 8022,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								3323,
+								3323
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Text/Plain text.tmLanguage",
+							"tab_size": 3,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 1097.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 2,
+					"stack_multiselect": false,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "cpp/makefile",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 834,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								679,
+								679
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Makefile/Makefile.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"stack_multiselect": false,
+					"type": "text"
+				},
+				{
+					"buffer": 2,
+					"file": "cpp/main.cpp",
+					"selected": true,
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 33615,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								0,
+								0
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/C++/C++.sublime-syntax",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"stack_multiselect": false,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 44.0
+	},
+	"input":
+	{
+		"height": 0.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"pinned_build_system": "",
+	"project": "2026-pkpd-cleanrepo.sublime-project",
+	"replace":
+	{
+		"height": 84.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 500.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"",
+				"~/kagera-beta-calibration.sublime-project"
+			]
+		],
+		"width": 380.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": true,
+	"show_tabs": false,
+	"side_bar_visible": true,
+	"side_bar_width": 442.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
