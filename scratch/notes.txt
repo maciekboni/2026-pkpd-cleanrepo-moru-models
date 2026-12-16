@@ -1,0 +1,9 @@
+Dec 16 2026
+
+First big challenges
+
+1. We know that the treatment success as a function of age is one of the hardest plots to make.
+
+2. We know that the "extinction threshold" is artificial and has a large effect
+
+3. We know that LUM dosing, and maybe ART dosing, could be occasion dependent or occasion specific

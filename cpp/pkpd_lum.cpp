@@ -111,7 +111,7 @@ int pkpd_lum::rhs_ode(double t, const double y[], double f[], void *pkd_object )
     static double last_logged_hour = -1.0;  //Just a placeholder, will be updated when the first log is written
     double current_hour = floor(t);
 
-    if (current_hour > last_logged_hour) {
+    /*if (current_hour > last_logged_hour) {
         std::string filename_kill_lum = "parasite_killing_constant_" + std::to_string(static_cast<int>(p->patient_weight)) + "kg_lumefantrine.txt";
         std::ofstream outputFile_kill_lum;
         outputFile_kill_lum.open(filename_kill_lum, std::ios::app);
@@ -122,7 +122,7 @@ int pkpd_lum::rhs_ode(double t, const double y[], double f[], void *pkd_object )
         } else {
             std::cerr << "Error opening " << filename_kill_lum << " for writing." << std::endl;
         }
-    }
+    }*/
 
     f[3] = - a * y[3];          // NOTE there is no parasite growth here because the PMF factor for parasite growth is done
                                 // manually in the main diff-eq loop
@@ -145,6 +145,7 @@ void pkpd_lum::give_next_dose_to_patient( double fractional_dose_taken )
         // for LUM there is no need to get a new F1 param for each dose
         //y0[0] +=  v_dosing_amounts[num_doses_given] * vprms[i_lum_F1_thisdose] * fractional_dose_taken;
 
+        // here you are adding a total mg dose amount into the y0 compartment
         y0[0] +=  v_dosing_amounts[num_doses_given] * fractional_dose_taken;
         
         num_doses_given++;

@@ -491,7 +491,7 @@ int main(int argc, char* argv[])
             auto dyn2 = new pkpd_lum();
             //fprintf(stderr, "\tlum object created pi = %d \r", pi); fflush(stderr);
 
-            //Drawing parasitaemia from a uniform distribution
+            //Drawing initial parasitaemia from a uniform distribution
 
             // double min_patient_parasitaemia_log10 = log10(6000); // Minimum parasitaemia
             // double max_patient_parasitaemia_log10 = log10(70000); // Maximum parasitaemia

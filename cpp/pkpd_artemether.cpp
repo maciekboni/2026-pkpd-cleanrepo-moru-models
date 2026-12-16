@@ -108,7 +108,7 @@ int pkpd_artemether::rhs_ode(double t, const double y[], double f[], void *pkd_o
     static double last_logged_hour = -1.0;  //Just a placeholder, will be updated when the first log is written
     double current_hour = floor(t);
 
-    if (current_hour > last_logged_hour) {
+    /*if (current_hour > last_logged_hour) {
         std::string filename_kill_art = "parasite_killing_constant_" + std::to_string(static_cast<int>(p->patient_weight)) + "kg_artemether.txt";
         std::ofstream outputFile_kill_art;
         outputFile_kill_art.open(filename_kill_art, std::ios::app);
@@ -121,7 +121,7 @@ int pkpd_artemether::rhs_ode(double t, const double y[], double f[], void *pkd_o
         else {
         std::cerr << "Error opening" << filename_kill_art <<" for writing." << std::endl;
         }
-    }
+    }*/
 
     f[9] = -a * y[9];
     
